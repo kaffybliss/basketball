@@ -1,0 +1,156 @@
+header{
+    background: rgb(17, 17, 17);
+    background-image: url(image/basketball.jpg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+}
+header{
+    position: relative;
+}
+header::before{
+    content:'';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    /* background-color: rgba(233, 228, 228, 0.527); */
+}
+body{
+    background-color: rgb(213, 231, 243);
+}
+
+
+.navbar-nav{
+    z-index:3 ;
+    
+}
+.our{
+    background-color: rgb(230, 108, 28);
+    color: white;
+    
+    
+}
+.circle{
+    background-color: black;
+    color: white;
+    position: relative; 
+    top: 290px;
+    bottom: 260px;
+    padding: 10px;
+    padding-top: 38px;
+
+}
+
+
+.kaffy{
+
+border-radius: 95px;
+position: absolute;
+right: 110px;
+bottom:285px ;
+}
+
+.apple{
+    padding-top: 5px;
+}
+.good{
+    padding-top: 380px;
+    padding-left: 300px;
+}
+
+.two{
+    color: white;
+
+}
+.head{
+    position: relative;
+    right:80px ;
+    bottom:85px ;
+    left: 0px;
+
+}
+.mmm{
+    text-align: end;
+}
+
+.by{
+    background-color: rgb(248, 160, 44);
+    border: 100px;
+    border-radius: 8px;
+    padding: 5px;
+    margin-left: 195px;
+
+}
+.card-body{
+    box-shadow: 15px 15px 15px black; 
+
+    border-radius:6px ;
+    background-color: rgb(46, 45, 43);
+    color: white;
+    padding: 6px;
+    padding-top: 12px;
+}  
+.card-tittle{
+    padding-top: 20px;
+}
+.why{
+    padding-bottom: 20px;
+}
+
+.of{
+    background-color: rgb(248, 143, 6);
+    color: white;
+    padding: 60px;
+    /* box-shadow: 15px 15px 15px rgb(102, 126, 128); */
+     padding-top: 80px;
+     padding-bottom: 80px;
+} 
+.bem{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.vow{
+    padding-top: 150px;
+}
+/* .text{
+    padding: 20px;
+align-items: center; */
+
+
+.section{
+    padding: 50px;
+}
+
+.portfolio-section h3{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+   padding: 80px;
+}
+.portfolio-section  img{
+    border-radius: 50%;
+    height: 100%;
+    width: 100%;
+    object-position: 50%;
+    object-fit: cover;
+    position: relative;
+    left: 110px;
+    top: auto;
+    bottom: 70px;
+}
+.date{
+    box-shadow: 10px 10px 10px rgb(61, 60, 58);
+    padding-bottom: 180px;
+}
+.text1{
+    padding-top: 40px;
+
+}
+.pen{
+    padding-bottom: 160px;
+}
+.penn{
+    padding-top: 160px;
+}
